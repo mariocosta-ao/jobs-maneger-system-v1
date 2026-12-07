@@ -23,8 +23,8 @@ class UserFactory extends Factory
     public function definition()
     {
         return [
-            'name' => "admin", //$this->faker->name(),
-            'email' => "admin@admin.com", //$this->faker->unique()->safeEmail(),
+            'name' => "Sys Admin", //$this->faker->name(),
+            'email' => "admin@jobs.ao", //$this->faker->unique()->safeEmail(),
             'email_verified_at' => now(),
             'username'=>"admin",
             'level' => 'Administrador-Master',
