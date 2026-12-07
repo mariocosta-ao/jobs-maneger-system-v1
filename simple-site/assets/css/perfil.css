@@ -1,0 +1,125 @@
+/*Formatacão do corpo do site*/
+#hero {
+  width: 100%;
+  height: 85vh;
+  background: url("../img/criar-conta.jpg") top center;
+  background-size: cover;
+  position: relative;
+  background-color: #000;
+}
+#hero:before {
+  background: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+#hero .container {
+  padding-top: 72px;
+}
+@media (max-width: 992px) {
+  #hero .container {
+    padding-top: 62px;
+  }
+}
+#hero h1 {
+  margin: 0;
+  font-size: 30pt;
+  font-weight: 600;
+  line-height: 50px;
+  color: #6776f4;
+  font-family: "Poppins", sans-serif;
+  margin-top: 20rem;
+}
+@media (min-width: 1024px) {
+  #hero {
+    background-attachment: fixed;
+  }
+}
+@media (max-width: 768px) {
+  #hero {
+    height: 100vh;
+  }
+  #hero h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  #hero ul {
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 6rem;
+
+  }
+}#hero ul{
+  margin-top: 1rem;
+  list-style: none;
+  border: 1px solid #4153f159;
+  background-color: #090f4198;
+  font-family: "Raleway", sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+#hero ul li{
+  display: inline-block;
+  color: #eee;
+  font-weight: 600;
+}
+#hero ul li a{
+  color: #eee;
+  
+}
+#hero ul li a:hover{
+  color: #6776f4;
+}
+
+/*Contactos*/
+
+.contact .info {
+  padding: 40px;
+  box-shadow: 0px 2px 15px rgb(233, 233, 233);
+  overflow: hidden;
+}
+.contact .info h3 {
+  font-weight: 600;
+  font-size: 24px;
+  font-family: "Raleway", sans-serif;
+}
+
+.contact .php-email-form {
+  width: 100%;
+  background: #eee;
+}
+.contact .php-email-form .form-group {
+  padding-bottom: 8px;
+}
+.contact .php-email-form .form-control select option{
+border-color: #000;
+}
+
+.contact .php-email-form button[type=submit] {
+  background: #4154f1;
+  border: 0;
+  padding: 13px 50px;
+  color: #fff;
+  transition: 0.4s;
+  border-radius: 4px;
+}
+.contact .php-email-form button[type=submit]:hover {
+  background: #6776f4;
+}
+
+.contact .php-email-form  button[type=reset] {
+  background: #b10000;
+  border: 0;
+  padding: 13px 50px;
+  color: #fff;
+  transition: 0.4s;
+  border-radius: 4px;
+}
+.contact .php-email-form button[type=reset]:hover {
+  background: #d62a2a;
+}

@@ -1,0 +1,12 @@
+Arquitetura Do Sistema
+	Colocar diagrama MVC
+	Dizer como é que eles funcionam no sistema
+	Dizer As ferramaentas Usadas Para Cada Moddulo
+	Como é que eles conversam!
+
+na Introdução Colocar Uma Tabela: Distribuição de Tarefas
+Com Nome e atividades
+gestão de perfil: dizer quem tem acesso a que!
+
+peengler.com
+horadecorar.com.br
